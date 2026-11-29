@@ -1030,11 +1030,30 @@ function olustur(CFG) {
     const L = SAFE, R = w - SAFE;
     // Uygulama QR (sağ üst): beyaz zemin, 20 mm QR + 4 modül sessiz alan; altında "Uygulamayı indir"
     const Q = window.KQR_QR_APP, n = Q ? Q.rows.length : 29, qs = 20, qm = qs / n, qz = 4 * qm, box = qs + 2 * qz;
-    const qx = R - box, qy = SAFE;
-    ctx.fillStyle = C.W; ctx.fillRect(qx, qy, box, box);
+    // ARKA.qrVizor (Tasarım 2, 29 Kasım, Adem): QR sarı köşeli vizörün içinde, köşeleri yuvarlak beyaz zemin,
+    // ortasında logo ikonu; başlık "Kameranla okut, indir". vp = vizörün QR zemininden taşma payı.
+    const VZ = ARKA.qrVizor, vp = VZ ? 1.5 : 0;
+    const qx = R - box - vp, qy = SAFE + vp;
+    ctx.fillStyle = C.W;
+    if (VZ) { rr(ctx, qx, qy, box, box, 1.3); ctx.fill(); } else ctx.fillRect(qx, qy, box, box);
     appQR(ctx, qx + qz, qy + qz, qs);
-    txt(ctx, 'Uygulamayı indir', qx + box / 2, qy + box + 3.9, { size: 7.5 * PT, w: 700, color: C.W, align: 'center' });
-    txt(ctx, 'mobile.kisiselqr.com', qx + box / 2, qy + box + 7.1, { size: 7 * PT, w: 600, color: C.Y, align: 'center' });
+    if (VZ) {
+      // Vizör: 4 köşe braketi (etiketlerdeki çerçeve dili)
+      const x0 = qx - vp, y0 = qy - vp, x1 = qx + box + vp, y1 = qy + box + vp, a = box * 0.2, r = 1.4;
+      ctx.strokeStyle = C.Y; ctx.lineWidth = 0.75; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.setLineDash([]);
+      ctx.beginPath();
+      ctx.moveTo(x0, y0 + a); ctx.arcTo(x0, y0, x0 + a, y0, r); ctx.lineTo(x0 + a, y0);
+      ctx.moveTo(x1 - a, y0); ctx.arcTo(x1, y0, x1, y0 + a, r); ctx.lineTo(x1, y0 + a);
+      ctx.moveTo(x1, y1 - a); ctx.arcTo(x1, y1, x1 - a, y1, r); ctx.lineTo(x1 - a, y1);
+      ctx.moveTo(x0 + a, y1); ctx.arcTo(x0, y1, x0, y1 - a, r); ctx.lineTo(x0, y1 - a);
+      ctx.stroke();
+      // Ortada logo ikonu (5 modül) + 1 modül beyaz pay. ECC M ile okunur; render'da qr_kontrol.py ile doğrulandı.
+      const lg = 5 * qm, lp = qm, cx = qx + box / 2, cy = qy + box / 2;
+      ctx.fillStyle = C.W; rr(ctx, cx - lg / 2 - lp, cy - lg / 2 - lp, lg + 2 * lp, lg + 2 * lp, 0.6); ctx.fill();
+      logoIcon(ctx, cx - lg / 2, cy - lg / 2, lg, C.K100);
+    }
+    txt(ctx, VZ ? 'Kameranla okut, indir' : 'Uygulamayı indir', qx + box / 2, qy + box + vp + 3.9, { size: 7.5 * PT, w: 700, color: C.W, align: 'center' });
+    txt(ctx, 'mobile.kisiselqr.com', qx + box / 2, qy + box + vp + 7.1, { size: 7 * PT, w: 600, color: C.Y, align: 'center' });
     // 15 Kasım: "iOS 15+ · Android 7+" satırı kaldırıldı (Adem).
 
     // Üst-sol: başlık + açıklama (QR'ın solunda). Yapıştırma yeri belirtilmez: etiket dilenen yere yapıştırılır.
@@ -1059,7 +1078,7 @@ function olustur(CFG) {
       ctx.beginPath(); ctx.moveTo(L + 0.6, y - 0.85); ctx.lineTo(L + 1.02, y - 0.4); ctx.lineTo(L + 1.72, y - 1.32); ctx.stroke();
       txt(ctx, g, L + 3.3, y, { size: 7 * PT, w: 600, color: C.KB });
     });
-    const ustAlt = Math.max(gy0 + (guven.length - 1) * 3.15 + 1, qy + box + 9.6);
+    const ustAlt = Math.max(gy0 + (guven.length - 1) * 3.15 + 1, qy + box + vp + 9.6);
 
     // Alt sıra ölçüleri önce hesaplanır: rozet yığını (eşit genişlik) ve onun üstündeki aktivasyon kutusu,
     // orta bloğun alt sınırını belirler.

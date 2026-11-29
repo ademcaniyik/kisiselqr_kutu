@@ -165,6 +165,7 @@
       // 28 Kasım (Adem): "Kutudaki örneği kamerayla deneyebilirsin." cümlesi kaldırıldı.
       aktGovde: 'Uygulamayı indir, etiketini uygulamanın içinden okut.',
       rozetH: 8, adimH: 11.5, altHiza: true,
+      qrVizor: true,                     // sağ üst QR: sarı vizör + logo (29 Kasım, Adem)
       yasal: (URETICI, ADRES) => [
         [['Kutu içeriği: ', 700], ['1 QR Etiket (8 × 5 cm), yüzey temizleme mendili, kullanım kılavuzu', 400]],
         [['Üretici: ', 700], [URETICI, 400]],
