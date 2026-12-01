@@ -58,9 +58,9 @@ th{font:600 11px/1.2 var(--mono); letter-spacing:.06em; text-transform:uppercase
     <h1>Kullanım Kılavuzu: Ortadan Katlanan Tek Yaprak</h1>
     <p class="lead">Kutunun içine ortadan katlanıp konan kılavuz. Dış yüzde kapak ve sık sorulanlar, iç yüzde 7 adım: kurulum (1–4), profili hazırlama ve deneme (5–7). Kutuyla aynı çizimler ve aynı etiket kullanıldı. Uygulama QR'ı gerçek, mobile.kisiselqr.com'a gider.</p>
     <dl class="antet">
-      <div><dt>Açık ölçü</dt><dd>180 × 130 mm</dd></div>
-      <div><dt>Kapalı (ortadan kırım)</dt><dd>90 × 130 mm</dd></div>
-      <div><dt>Kutu iç ölçüsü</dt><dd>96 × 136 mm · 3 mm pay</dd></div>
+      <div><dt>Açık ölçü</dt><dd>160 × 115,5 mm</dd></div>
+      <div><dt>Kapalı (ortadan kırım)</dt><dd>80 × 115,5 mm</dd></div>
+      <div><dt>Kutu iç ölçüsü</dt><dd>86,4 × 122,4 mm · 3,2 / 3,45 mm pay</dd></div>
       <div><dt>Taşma / güvenli alan</dt><dd>3 mm / 4 mm</dd></div>
       <div><dt>Baskı</dt><dd>4 + 4 renk, çift yüz</dd></div>
       <div><dt>Kâğıt (öneri)</dt><dd>115–135 g mat kuşe</dd></div>
@@ -92,7 +92,7 @@ th{font:600 11px/1.2 var(--mono); letter-spacing:.06em; text-transform:uppercase
   <section id="kapali" class="yuz" hidden aria-label="Katlanmış görünüm">
     <div class="yuz-h"><h2>Katlanmış görünüm</h2><p>Kutudan çıktığı hali, açılınca görülen iç yüz ve arkası</p></div>
     <div class="kapali">
-      <figure><canvas id="cv-kapak" width="10" height="10"></canvas><figcaption>Kapak (90 × 130 mm)</figcaption></figure>
+      <figure><canvas id="cv-kapak" width="10" height="10"></canvas><figcaption>Kapak (80 × 115,5 mm)</figcaption></figure>
       <figure><canvas id="cv-acilmis" width="10" height="10"></canvas><figcaption>Açılınca</figcaption></figure>
       <figure><canvas id="cv-arka" width="10" height="10"></canvas><figcaption>Arka</figcaption></figure>
     </div>
@@ -166,7 +166,7 @@ th{font:600 11px/1.2 var(--mono); letter-spacing:.06em; text-transform:uppercase
     const c = document.createElement('canvas');
     K.ciz(c, yuz, { kilavuz: false, tasma: true, pxmm: 12 });     // ~305 dpi, 3 mm taşmalı
     const a = document.createElement('a');
-    a.download = `kisiselqr_kilavuz_${yuz === 'dis' ? 'dis' : 'ic'}_yuz_186x136mm.png`; a.href = c.toDataURL('image/png'); a.click();
+    a.download = `kisiselqr_kilavuz_${yuz === 'dis' ? 'dis' : 'ic'}_yuz_166x121.5mm.png`; a.href = c.toDataURL('image/png'); a.click();
   }
   $('#gorunum').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;

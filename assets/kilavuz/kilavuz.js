@@ -1,19 +1,25 @@
 /* Kişisel QR – kullanım kılavuzu (kutunun içine konan, ortadan tek kırımlı kâğıt)
- * Açık ölçü 180 × 130 mm, kapalı 90 × 130 mm (kutu iç ölçüsü 96 × 136 mm: her yanda 3 mm pay). Taşma 3 mm, güvenli alan 4 mm.
+ * Açık ölçü 160 × 115,5 mm, kapalı 80 × 115,5 mm (1 Aralık: kutu %90, iç ölçü 86,4 × 122,4 mm; yanlarda 3,2 mm, üst/altta 3,45 mm pay; taşıyıcı 82 × 118).
+ * Yüzler eski 90 × 130 mm ızgarada çizilir, ciz() içinde 0,889 ile küçültülür; metin gerçek baskıda ≥ 6 pt kalır. Taşma 3 mm, güvenli alan 4 mm.
  * Dış yüz: [Arka | Kapak]. İç yüz: [Kurulum 1–4 | Hazırla ve dene 5–7]. Kapak açılınca iç yüz soldan sağa okunur.
  * Çizimler mm koordinatında; kutuyla aynı öğeler (logo, orijinal etiket, adım kutucukları, ikonlar, vitrin ekranı) tasarim1.js'ten.
  * Metinlerdeki her bilgi uygulama ve web kodundan doğrulandı (kilavuz.html → "Bilgilerin dayanağı").
  */
 (function () {
   const L = window.KQRTasarim1.lib, C = L.colors, PT = L.PT;
-  const W = 180, H = 130, P = 90, B = 3, SAFE = 4, M = 6;    // M: panel iç kenar boşluğu (güvenli alan + 2 mm)
+  // Çizim ızgarası (eski 90 × 130 panel): P, H, B, M bu ızgarada. B = 3,5: 0,889 ile küçülünce taşma ≥ 3,1 mm kalır.
+  const H = 130, P = 90, B = 3.5, M = 6;
+  // Gerçek baskı ölçüsü (mm)
+  const WW = 160, HW = 115.5, PW = 80, BB = 3, SAFE = 4;
+  const SC = PW / P, SY = HW / H;                              // ızgara → gerçek ölçek (≈ 0,889)
+  const fl = z => Math.max(z, 6 * PT / SC);                    // gerçek baskıda en az 6 pt
   const KB = '#F4F4F2', GRI = '#55595F', CIZGI = '#D9D9D4';
 
   // ------------------------------------------------------------ yazı
-  const t = (ctx, s, x, y, size, o) => L.txt(ctx, s, x, y, Object.assign({ size, w: 400, color: C.K100 }, o || {}));
+  const t = (ctx, s, x, y, size, o) => L.txt(ctx, s, x, y, Object.assign({ size: fl(size), w: 400, color: C.K100 }, o || {}));
   // Paragraf: kelime kaydırmalı, döndürdüğü değer son satırın altı (mm)
   function para(ctx, s, x, y, maxW, size, o) {
-    o = o || {};
+    o = o || {}; size = fl(size);
     const lh = o.lh || size * 1.32, w = o.w || 400;
     const satirlar = L.wrap(ctx, s, maxW, size, w);
     satirlar.forEach((ln, i) => t(ctx, ln, x, y + size * 0.74 + i * lh, size, { w, color: o.color || C.K100, align: o.align }));
@@ -21,7 +27,7 @@
   }
   // Bölüm etiketi: sarı (ya da siyah) şerit üstünde küçük büyük harf
   function sekme(ctx, s, x, y, zemin, renk) {
-    const fs = 6.6 * PT, w = L.tw(ctx, s, fs, 800) + 3.6;
+    const fs = fl(6.6 * PT), w = L.tw(ctx, s, fs, 800) + 3.6;
     L.rr(ctx, x, y, w, 4.2, 1); ctx.fillStyle = zemin || C.Y; ctx.fill();
     t(ctx, s, x + 1.8, y + 2.95, fs, { w: 800, color: renk || C.K100 });
     return w;
@@ -94,7 +100,7 @@
     bloklar.forEach((k, i) => {
       numara(ctx, i + 5, x0 + 2.4, y + 2.1, 2.4, C.K100, C.Y);
       let yy = para(ctx, k.b, tx, y - 0.1, tw, 8.6 * PT, { w: 800 }) + 0.6;
-      y = para(ctx, k.s, tx, yy, tw, 6.9 * PT) + 4;
+      y = para(ctx, k.s, tx, yy, tw, 6.9 * PT) + 3;   // 4 → 3: %90 ölçekte 6 pt tabanı satırları uzattı, alt kutu taşmasın
     });
 
     // Okutan kişi ne görür? (siyah kutu: vitrin ekranlı telefon + gerçek uyarı türleri)
@@ -170,7 +176,7 @@
     L.EK_OZELLIK.forEach(([ik, ad], i) => {
       const cx = x0 + 3 + (i % 3) * hw, cy = ky + 7 + Math.floor(i / 3) * 8.6, es = 5.2;
       ctx.save(); ctx.translate(cx, cy); ctx.scale(es / 10, es / 10); L.EK_IKON[ik](ctx); ctx.restore();
-      const satir = L.wrap(ctx, ad, hw - es - 2.2, 6.2 * PT, 600);
+      const satir = L.wrap(ctx, ad, hw - es - 2.2, fl(6.2 * PT), 600);
       satir.forEach((ln, k) => t(ctx, ln, cx + es + 1.4, cy + 2.4 + (k - (satir.length - 1) / 2) * 2.6, 6.2 * PT, { w: 600, color: C.W }));
     });
     // güvenlik ve destek
@@ -193,20 +199,22 @@
   function ciz(canvas, yuz, o) {
     o = o || {};
     const k = o.pxmm || 10, tasma = o.tasma !== false;
-    const ox = tasma ? B : 0, CW = W + (tasma ? 2 * B : 0), CH = H + (tasma ? 2 * B : 0);
+    const ox = tasma ? BB : 0, CW = WW + (tasma ? 2 * BB : 0), CH = HW + (tasma ? 2 * BB : 0);
     canvas.width = Math.round(CW * k); canvas.height = Math.round(CH * k);
     const ctx = canvas.getContext('2d');
     ctx.setTransform(k, 0, 0, k, 0, 0); ctx.clearRect(0, 0, CW, CH);
     ctx.save(); ctx.translate(ox, ox);
-    if (!tasma) { ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.clip(); }
+    if (!tasma) { ctx.beginPath(); ctx.rect(0, 0, WW, HW); ctx.clip(); }
+    ctx.save(); ctx.scale(SC, SY);
     if (yuz === 'dis') { arka(ctx); kapak(ctx); } else { icSol(ctx); icSag(ctx); }
+    ctx.restore();
     if (o.kilavuz) {
       ctx.setLineDash([]); ctx.lineWidth = 0.25;
       ctx.strokeStyle = '#EC008C'; ctx.setLineDash([2.4, 1.4]);
-      ctx.beginPath(); ctx.moveTo(P, -B); ctx.lineTo(P, H + B); ctx.stroke();                          // kırım
-      ctx.setLineDash([]); ctx.strokeStyle = 'rgba(236,0,140,0.9)'; ctx.strokeRect(0, 0, W, H);       // kesim
+      ctx.beginPath(); ctx.moveTo(PW, -BB); ctx.lineTo(PW, HW + BB); ctx.stroke();                          // kırım
+      ctx.setLineDash([]); ctx.strokeStyle = 'rgba(236,0,140,0.9)'; ctx.strokeRect(0, 0, WW, HW);       // kesim
       ctx.strokeStyle = 'rgba(0,160,255,0.85)'; ctx.setLineDash([1, 1]);                                // güvenli alan
-      [[0, P], [P, W]].forEach(([a, b]) => ctx.strokeRect(a + SAFE, SAFE, b - a - 2 * SAFE, H - 2 * SAFE));
+      [[0, PW], [PW, WW]].forEach(([a, b]) => ctx.strokeRect(a + SAFE, SAFE, b - a - 2 * SAFE, HW - 2 * SAFE));
       ctx.setLineDash([]);
     }
     ctx.restore();
@@ -219,5 +227,5 @@
     return Promise.all(r).catch(() => {});
   }
 
-  window.KQRKilavuz = { ciz, ready, OLCU: { W, H, P, B, SAFE } };
+  window.KQRKilavuz = { ciz, ready, OLCU: { W: WW, H: HW, P: PW, B: BB, SAFE } };
 })();
