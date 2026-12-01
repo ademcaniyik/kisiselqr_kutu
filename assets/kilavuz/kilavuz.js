@@ -2,11 +2,14 @@
  * Açık ölçü 160 × 115,5 mm, kapalı 80 × 115,5 mm (1 Aralık: kutu %90, iç ölçü 86,4 × 122,4 mm; yanlarda 3,2 mm, üst/altta 3,45 mm pay; taşıyıcı 82 × 118).
  * Yüzler eski 90 × 130 mm ızgarada çizilir, ciz() içinde 0,889 ile küçültülür; metin gerçek baskıda ≥ 6 pt kalır. Taşma 3 mm, güvenli alan 4 mm.
  * Dış yüz: [Arka | Kapak]. İç yüz: [Kurulum 1–4 | Hazırla ve dene 5–7]. Kapak açılınca iç yüz soldan sağa okunur.
- * Çizimler mm koordinatında; kutuyla aynı öğeler (logo, orijinal etiket, adım kutucukları, ikonlar, vitrin ekranı) tasarim1.js'ten.
+ * Çizimler mm koordinatında; kutuyla aynı öğeler (logo, 04 Vizör etiketi, adım kutucukları, ikonlar, vitrin ekranı) tasarim1.js / tasarim2.js'ten.
  * Metinlerdeki her bilgi uygulama ve web kodundan doğrulandı (kilavuz.html → "Bilgilerin dayanağı").
  */
 (function () {
-  const L = window.KQRTasarim1.lib, C = L.colors, PT = L.PT;
+  // 1 Aralık (Adem): etiket 04 Vizör (yatay 80 × 50) seçildi. Kutu Tasarım 2'si bu etiketle çizildiği için kılavuz da Tasarım 2'nin ortak araçlarını kullanır;
+  // Tasarım 2 yoksa Tasarım 1'e düşer (eski dikey etiket).
+  const T = window.KQRTasarim2 || window.KQRTasarim1;
+  const L = T.lib, C = L.colors, PT = L.PT;
   // Çizim ızgarası (eski 90 × 130 panel): P, H, B, M bu ızgarada. B = 3,5: 0,889 ile küçülünce taşma ≥ 3,1 mm kalır.
   const H = 130, P = 90, B = 3.5, M = 6;
   // Gerçek baskı ölçüsü (mm)
@@ -135,7 +138,8 @@
     para(ctx, 'Kurulum 4 adım. İçeriyi aç, 1. adımla uygulamayı indirerek başla.', x0, y, cw * 0.62, 7.6 * PT, { color: '#C9CCD1' });
     // etiket: hafif eğik, gölgeli
     ctx.save(); ctx.translate(P + 45, 70); ctx.rotate(0.08);
-    L.sticker(ctx, -15, -24, 30, { shadow: 26, edge: 6 });
+    if (T.yatayStk) T.yatayStk(ctx, -31, -19.4, 62, { shadow: 26, edge: 6 });   // 04 Vizör, yatay
+    else L.sticker(ctx, -15, -24, 30, { shadow: 26, edge: 6 });
     ctx.restore();
     // slogan (kutunun ön yüzüyle aynı)
     const sy = 104, ss = 10.5 * PT;
@@ -222,7 +226,7 @@
   }
 
   function ready() {
-    const r = [window.KQRTasarim1.ready()];
+    const r = [T.ready()];
     if (window.KQREtiket) r.push(window.KQREtiket.ready());
     return Promise.all(r).catch(() => {});
   }
