@@ -21,14 +21,14 @@ import math, json, os, sys, zlib
 # =====================================================================
 # PARAMETRELER  (ölçüler mm; yalnızca bu bloğu değiştirin)
 # =====================================================================
-G  = 96.0    # iç genişlik
-D  = 18.0    # iç derinlik
-Y  = 136.0   # iç yükseklik
+G  = 86.4    # iç genişlik (v2: %90, 96 × 0,9)
+D  = 16.2    # iç derinlik (v2: %90, 18 × 0,9)
+Y  = 122.4   # iç yükseklik (v2: %90, 136 × 0,9)
 T  = 0.45    # karton kalınlığı (350 g/m² GC1)
 H  = 35.0    # Euro başlık yüksekliği
 GL = 15.0    # tutkal payı genişliği
 STACK = 8.0  # içerik paket kalınlığı (VARSAYIM – ölçülünce güncelleyin)
-VERSION = "v1"
+VERSION = "v2"   # v1 = %100 kutu (96×18×136), v2 = %90 kutu (86,4×16,2×122,4)
 
 # --- ikincil parametreler ---
 DUST_L = 25.0         # toz kapağı boyu
@@ -48,8 +48,8 @@ HOLE_TOP = 8.0        # Euro delik üst kenarı – başlık bigisi
 OVAL_W, OVAL_H, CIRCLE_D = 32.0, 8.0, 10.0
 BLEED, SAFE, HOLE_CLEAR = 3.0, 4.0, 3.0
 SEAL_D = 20.0
-LOT_W, LOT_H, LOT_UP = 10.0, 15.0, 8.0
-CARRIER = (92.0, 132.0); ACT_CARD = (85.6, 54.0); WIPE = (60.0, 80.0)
+LOT_W, LOT_H, LOT_UP = 8.5, 15.0, 8.0   # v2 (%90): yan panel 16,7 mm → lot kutusu 10 → 8,5 mm (güvenli alana sığsın)
+CARRIER = (82.0, 118.0); ACT_CARD = (80.0, 50.0); WIPE = (60.0, 80.0)   # v2 (%90): taşıyıcı ≈82×118, aktivasyon kartı 80×50 (etiketle aynı)
 # =====================================================================
 
 ALLOW = math.ceil(T * 2 - 1e-9) / 2          # bigi payı (t=0,45 → 0,5)

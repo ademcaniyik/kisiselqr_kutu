@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="282.200mm" height="311.600mm" viewBox="0 0 282.200 311.600">
+<title>Candemsoft QR Kutu Açınımı v2</title>
+<desc>1 birim = 1 mm. Bicak katmanı: spot renk "Bicak" (ekranda #EC008C), 0,25 pt, overprint (overprint ve spot tanımı PDF dosyasında).</desc>
+<g id="Tasma" data-name="Tasma" inkscape:groupmode="layer" inkscape:label="Tasma" transform="translate(26.000 26.000)">
+<path d="M-3.000 78.292 L-3.000 202.608 L-2.000 204.608 L-2.000 222.478 L0.969 229.900 L15.731 229.900 L18.700 222.478 L18.700 204.900 L101.600 204.900 L101.600 222.478 L104.569 229.900 L118.300 229.900 L118.300 230.638 L118.307 230.904 L118.330 231.207 L118.368 231.509 L118.422 231.808 L118.491 232.104 L118.574 232.396 L118.673 232.684 L118.785 232.967 L118.912 233.243 L119.053 233.512 L119.207 233.774 L119.375 234.028 L119.555 234.273 L119.747 234.509 L119.951 234.734 L120.166 234.949 L120.391 235.153 L120.627 235.345 L120.872 235.525 L121.126 235.693 L121.388 235.847 L121.657 235.988 L121.933 236.115 L122.216 236.227 L122.504 236.326 L122.796 236.409 L123.092 236.478 L123.391 236.532 L123.693 236.570 L123.996 236.593 L124.262 236.600 L203.238 236.600 L203.504 236.593 L203.807 236.570 L204.109 236.532 L204.408 236.478 L204.704 236.409 L204.996 236.326 L205.284 236.227 L205.567 236.115 L205.843 235.988 L206.112 235.847 L206.374 235.693 L206.628 235.525 L206.873 235.345 L207.109 235.153 L207.334 234.949 L207.549 234.734 L207.753 234.509 L207.945 234.273 L208.125 234.028 L208.293 233.774 L208.447 233.512 L208.588 233.243 L208.715 232.967 L208.827 232.684 L208.926 232.396 L209.009 232.104 L209.078 231.808 L209.132 231.509 L209.170 231.207 L209.193 230.904 L209.200 230.638 L209.200 221.308 L210.200 219.308 L210.200 204.202 L225.200 200.183 L225.200 80.717 L210.200 76.698 L210.200 41.000 L209.700 41.000 L209.700 2.962 L209.693 2.696 L209.670 2.393 L209.632 2.091 L209.578 1.792 L209.509 1.496 L209.426 1.204 L209.327 0.916 L209.215 0.633 L209.088 0.357 L208.947 0.088 L208.793 -0.174 L208.625 -0.428 L208.445 -0.673 L208.253 -0.909 L208.049 -1.134 L207.834 -1.349 L207.609 -1.553 L207.373 -1.745 L207.128 -1.925 L206.874 -2.093 L206.612 -2.247 L206.343 -2.388 L206.067 -2.515 L205.784 -2.627 L205.496 -2.726 L205.204 -2.809 L204.908 -2.878 L204.609 -2.932 L204.307 -2.970 L204.004 -2.993 L203.738 -3.000 L123.762 -3.000 L123.496 -2.993 L123.193 -2.970 L122.891 -2.932 L122.592 -2.878 L122.296 -2.809 L122.004 -2.726 L121.716 -2.627 L121.433 -2.515 L121.157 -2.388 L120.888 -2.247 L120.626 -2.093 L120.372 -1.925 L120.127 -1.745 L119.891 -1.553 L119.666 -1.349 L119.451 -1.134 L119.247 -0.909 L119.055 -0.673 L118.875 -0.428 L118.707 -0.174 L118.553 0.088 L118.412 0.357 L118.285 0.633 L118.173 0.916 L118.074 1.204 L117.991 1.496 L117.922 1.792 L117.868 2.091 L117.830 2.393 L117.807 2.696 L117.800 2.962 L117.800 41.000 L117.300 41.000 L117.300 51.000 L105.543 51.000 L101.843 47.300 L18.457 47.300 L14.757 51.000 L0.969 51.000 L-2.000 58.422 L-2.000 76.292 Z" fill="none" stroke="#4DFFFF" stroke-width="0.0882"/>
+<path d="M165.793 56.000 L175.711 56.000 L175.801 56.002 L175.853 56.006 L175.904 56.013 L175.954 56.022 L176.004 56.034 L176.054 56.048 L176.102 56.065 L176.150 56.085 L176.197 56.106 L176.242 56.131 L176.286 56.157 L176.329 56.186 L176.370 56.217 L176.409 56.250 L176.447 56.285 L176.483 56.321 L176.517 56.360 L176.549 56.400 L176.579 56.442 L176.606 56.486 L176.632 56.530 L176.655 56.577 L176.675 56.624 L176.694 56.672 L176.709 56.721 L176.722 56.771 L176.733 56.821 L176.741 56.872 L176.746 56.923 L176.749 56.974 L176.749 57.026 L176.746 57.077 L176.741 57.128 L176.733 57.179 L176.722 57.229 L176.709 57.279 L176.694 57.328 L176.675 57.376 L176.655 57.423 L176.632 57.470 L176.606 57.514 L176.579 57.558 L176.549 57.600 L176.517 57.640 L176.483 57.679 L176.447 57.715 L176.409 57.750 L176.370 57.783 L176.329 57.814 L176.286 57.843 L176.242 57.869 L176.197 57.894 L176.150 57.915 L176.102 57.935 L176.054 57.952 L176.004 57.966 L175.954 57.978 L175.904 57.987 L175.853 57.994 L175.801 57.998 L175.711 58.000 L165.793 58.000 L164.866 58.659 L164.779 58.714 L164.689 58.765 L164.597 58.811 L164.503 58.852 L164.406 58.888 L164.308 58.919 L164.209 58.946 L164.108 58.967 L164.007 58.982 L163.904 58.993 L163.801 58.998 L163.699 58.998 L163.596 58.993 L163.493 58.982 L163.392 58.967 L163.291 58.946 L163.192 58.919 L163.094 58.888 L162.997 58.852 L162.903 58.811 L162.811 58.765 L162.721 58.714 L162.634 58.659 L161.707 58.000 L151.789 58.000 L151.699 57.998 L151.647 57.994 L151.596 57.987 L151.546 57.978 L151.496 57.966 L151.446 57.952 L151.398 57.935 L151.350 57.915 L151.303 57.894 L151.258 57.869 L151.214 57.843 L151.171 57.814 L151.130 57.783 L151.091 57.750 L151.053 57.715 L151.017 57.679 L150.983 57.640 L150.951 57.600 L150.921 57.558 L150.894 57.514 L150.868 57.470 L150.845 57.423 L150.825 57.376 L150.806 57.328 L150.791 57.279 L150.778 57.229 L150.767 57.179 L150.759 57.128 L150.754 57.077 L150.751 57.026 L150.751 56.974 L150.754 56.923 L150.759 56.872 L150.767 56.821 L150.778 56.771 L150.791 56.721 L150.806 56.672 L150.825 56.624 L150.845 56.577 L150.868 56.530 L150.894 56.486 L150.921 56.442 L150.951 56.400 L150.983 56.360 L151.017 56.321 L151.053 56.285 L151.091 56.250 L151.130 56.217 L151.171 56.186 L151.214 56.157 L151.258 56.131 L151.303 56.106 L151.350 56.085 L151.398 56.065 L151.446 56.048 L151.496 56.034 L151.546 56.022 L151.596 56.013 L151.647 56.006 L151.699 56.002 L151.789 56.000 L161.707 56.000 L162.634 55.341 L162.721 55.286 L162.811 55.235 L162.903 55.189 L162.997 55.148 L163.094 55.112 L163.192 55.081 L163.291 55.054 L163.392 55.033 L163.493 55.018 L163.596 55.007 L163.699 55.002 L163.801 55.002 L163.904 55.007 L164.007 55.018 L164.108 55.033 L164.209 55.054 L164.308 55.081 L164.406 55.112 L164.503 55.148 L164.597 55.189 L164.689 55.235 L164.779 55.286 L164.866 55.341 Z" fill="none" stroke="#4DFFFF" stroke-width="0.0882"/>
+<path d="M165.793 30.000 L175.711 30.000 L175.801 30.002 L175.853 30.006 L175.904 30.013 L175.954 30.022 L176.004 30.034 L176.054 30.048 L176.102 30.065 L176.150 30.085 L176.197 30.106 L176.242 30.131 L176.286 30.157 L176.329 30.186 L176.370 30.217 L176.409 30.250 L176.447 30.285 L176.483 30.321 L176.517 30.360 L176.549 30.400 L176.579 30.442 L176.606 30.486 L176.632 30.530 L176.655 30.577 L176.675 30.624 L176.694 30.672 L176.709 30.721 L176.722 30.771 L176.733 30.821 L176.741 30.872 L176.746 30.923 L176.749 30.974 L176.749 31.026 L176.746 31.077 L176.741 31.128 L176.733 31.179 L176.722 31.229 L176.709 31.279 L176.694 31.328 L176.675 31.376 L176.655 31.423 L176.632 31.470 L176.606 31.514 L176.579 31.558 L176.549 31.600 L176.517 31.640 L176.483 31.679 L176.447 31.715 L176.409 31.750 L176.370 31.783 L176.329 31.814 L176.286 31.843 L176.242 31.869 L176.197 31.894 L176.150 31.915 L176.102 31.935 L176.054 31.952 L176.004 31.966 L175.954 31.978 L175.904 31.987 L175.853 31.994 L175.801 31.998 L175.711 32.000 L165.793 32.000 L164.866 32.659 L164.779 32.714 L164.689 32.765 L164.597 32.811 L164.503 32.852 L164.406 32.888 L164.308 32.919 L164.209 32.946 L164.108 32.967 L164.007 32.982 L163.904 32.993 L163.801 32.998 L163.699 32.998 L163.596 32.993 L163.493 32.982 L163.392 32.967 L163.291 32.946 L163.192 32.919 L163.094 32.888 L162.997 32.852 L162.903 32.811 L162.811 32.765 L162.721 32.714 L162.634 32.659 L161.707 32.000 L151.789 32.000 L151.699 31.998 L151.647 31.994 L151.596 31.987 L151.546 31.978 L151.496 31.966 L151.446 31.952 L151.398 31.935 L151.350 31.915 L151.303 31.894 L151.258 31.869 L151.214 31.843 L151.171 31.814 L151.130 31.783 L151.091 31.750 L151.053 31.715 L151.017 31.679 L150.983 31.640 L150.951 31.600 L150.921 31.558 L150.894 31.514 L150.868 31.470 L150.845 31.423 L150.825 31.376 L150.806 31.328 L150.791 31.279 L150.778 31.229 L150.767 31.179 L150.759 31.128 L150.754 31.077 L150.751 31.026 L150.751 30.974 L150.754 30.923 L150.759 30.872 L150.767 30.821 L150.778 30.771 L150.791 30.721 L150.806 30.672 L150.825 30.624 L150.845 30.577 L150.868 30.530 L150.894 30.486 L150.921 30.442 L150.951 30.400 L150.983 30.360 L151.017 30.321 L151.053 30.285 L151.091 30.250 L151.130 30.217 L151.171 30.186 L151.214 30.157 L151.258 30.131 L151.303 30.106 L151.350 30.085 L151.398 30.065 L151.446 30.048 L151.496 30.034 L151.546 30.022 L151.596 30.013 L151.647 30.006 L151.699 30.002 L151.789 30.000 L161.707 30.000 L162.634 29.341 L162.721 29.286 L162.811 29.235 L162.903 29.189 L162.997 29.148 L163.094 29.112 L163.192 29.081 L163.291 29.054 L163.392 29.033 L163.493 29.018 L163.596 29.007 L163.699 29.002 L163.801 29.002 L163.904 29.007 L164.007 29.018 L164.108 29.033 L164.209 29.054 L164.308 29.081 L164.406 29.112 L164.503 29.148 L164.597 29.189 L164.689 29.235 L164.779 29.286 L164.866 29.341 Z" fill="none" stroke="#4DFFFF" stroke-width="0.0882"/>
+</g>
+<g id="Tutkal_Alani" data-name="Tutkal_Alani" inkscape:groupmode="layer" inkscape:label="Tutkal_Alani" transform="translate(26.000 26.000)">
+<path d="M207.200 79.000 L222.200 83.019 L222.200 197.881 L207.200 201.900 Z" fill="#FFFFB8"/>
+<path d="M207.200 80.000 L207.989 79.211" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 81.600 L209.251 79.549" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 83.200 L210.512 79.888" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 84.800 L211.774 80.226" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 86.400 L213.036 80.564" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 88.000 L214.298 80.902" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 89.600 L215.560 81.240" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 91.200 L216.822 81.578" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 92.800 L218.084 81.916" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 94.400 L219.346 82.254" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 96.000 L220.607 82.593" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 97.600 L221.869 82.931" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 99.200 L222.200 84.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 100.800 L222.200 85.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 102.400 L222.200 87.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 104.000 L222.200 89.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 105.600 L222.200 90.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 107.200 L222.200 92.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 108.800 L222.200 93.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 110.400 L222.200 95.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 112.000 L222.200 97.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 113.600 L222.200 98.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 115.200 L222.200 100.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 116.800 L222.200 101.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 118.400 L222.200 103.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 120.000 L222.200 105.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 121.600 L222.200 106.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 123.200 L222.200 108.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 124.800 L222.200 109.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 126.400 L222.200 111.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 128.000 L222.200 113.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 129.600 L222.200 114.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 131.200 L222.200 116.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 132.800 L222.200 117.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 134.400 L222.200 119.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 136.000 L222.200 121.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 137.600 L222.200 122.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 139.200 L222.200 124.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 140.800 L222.200 125.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 142.400 L222.200 127.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 144.000 L222.200 129.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 145.600 L222.200 130.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 147.200 L222.200 132.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 148.800 L222.200 133.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 150.400 L222.200 135.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 152.000 L222.200 137.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 153.600 L222.200 138.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 155.200 L222.200 140.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 156.800 L222.200 141.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 158.400 L222.200 143.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 160.000 L222.200 145.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 161.600 L222.200 146.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 163.200 L222.200 148.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 164.800 L222.200 149.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 166.400 L222.200 151.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 168.000 L222.200 153.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 169.600 L222.200 154.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 171.200 L222.200 156.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 172.800 L222.200 157.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 174.400 L222.200 159.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 176.000 L222.200 161.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 177.600 L222.200 162.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 179.200 L222.200 164.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 180.800 L222.200 165.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 182.400 L222.200 167.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 184.000 L222.200 169.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 185.600 L222.200 170.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 187.200 L222.200 172.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 188.800 L222.200 173.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 190.400 L222.200 175.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 192.000 L222.200 177.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 193.600 L222.200 178.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 195.200 L222.200 180.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 196.800 L222.200 181.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 198.400 L222.200 183.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 200.000 L222.200 185.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M207.200 201.600 L222.200 186.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M208.976 201.424 L222.200 188.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M211.161 200.839 L222.200 189.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M213.347 200.253 L222.200 191.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M215.533 199.667 L222.200 193.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M217.718 199.082 L222.200 194.600" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M219.904 198.496 L222.200 196.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M222.090 197.910 L222.200 197.800" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M17.700 62.300 L17.700 52.300 L19.700 50.300 L100.600 50.300 L102.600 52.300 L102.600 62.300 Z" fill="#FFFFB8"/>
+<path d="M17.700 53.400 L20.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M17.700 55.000 L22.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M17.700 56.600 L24.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M17.700 58.200 L25.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M17.700 59.800 L27.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M17.700 61.400 L28.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M18.400 62.300 L30.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M20.000 62.300 L32.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M21.600 62.300 L33.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M23.200 62.300 L35.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M24.800 62.300 L36.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M26.400 62.300 L38.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M28.000 62.300 L40.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M29.600 62.300 L41.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M31.200 62.300 L43.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M32.800 62.300 L44.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M34.400 62.300 L46.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M36.000 62.300 L48.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M37.600 62.300 L49.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M39.200 62.300 L51.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M40.800 62.300 L52.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M42.400 62.300 L54.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M44.000 62.300 L56.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M45.600 62.300 L57.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M47.200 62.300 L59.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M48.800 62.300 L60.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M50.400 62.300 L62.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M52.000 62.300 L64.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M53.600 62.300 L65.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M55.200 62.300 L67.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M56.800 62.300 L68.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M58.400 62.300 L70.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M60.000 62.300 L72.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M61.600 62.300 L73.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M63.200 62.300 L75.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M64.800 62.300 L76.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M66.400 62.300 L78.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M68.000 62.300 L80.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M69.600 62.300 L81.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M71.200 62.300 L83.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M72.800 62.300 L84.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M74.400 62.300 L86.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M76.000 62.300 L88.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M77.600 62.300 L89.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M79.200 62.300 L91.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M80.800 62.300 L92.800 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M82.400 62.300 L94.400 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M84.000 62.300 L96.000 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M85.600 62.300 L97.600 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M87.200 62.300 L99.200 50.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M88.800 62.300 L100.700 50.400" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M90.400 62.300 L101.500 51.200" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M92.000 62.300 L102.300 52.000" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M93.600 62.300 L102.600 53.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M95.200 62.300 L102.600 54.900" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M96.800 62.300 L102.600 56.500" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M98.400 62.300 L102.600 58.100" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M100.000 62.300 L102.600 59.700" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+<path d="M101.600 62.300 L102.600 61.300" fill="none" stroke="#CCA352" stroke-width="0.1000"/>
+</g>
+<g id="Lot_Alani" data-name="Lot_Alani" inkscape:groupmode="layer" inkscape:label="Lot_Alani" transform="translate(26.000 26.000)">
+<path d="M107.700 178.900 L116.200 178.900 L116.200 193.900 L107.700 193.900 Z" fill="#D1FFFF" stroke="#1980FF" stroke-width="0.1500"/>
+<text x="111.962" y="191.406" font-family="Helvetica, Arial, sans-serif" font-size="1.7" font-weight="bold" fill="#1452CC" transform="rotate(-90 111.962 191.406)">LOT / TARİH</text>
+<text x="114.354" y="188.560" font-family="Helvetica, Arial, sans-serif" font-size="1.4" font-weight="normal" fill="#1452CC" transform="rotate(-90 114.354 188.560)">8,5×15</text>
+</g>
+<g id="Muhur_Alani" data-name="Muhur_Alani" inkscape:groupmode="layer" inkscape:label="Muhur_Alani" transform="translate(26.000 26.000)">
+<path d="M50.150 201.900 A10.000 10.000 0 0 1 70.150 201.900 Z" fill="#FFC79E" stroke="#FF4D00" stroke-width="0.1500" stroke-dasharray="1 0.6"/>
+<path d="M153.750 218.600 A10.000 10.000 0 0 1 173.750 218.600 Z" fill="#FFC79E" stroke="#FF4D00" stroke-width="0.1500" stroke-dasharray="1 0.6"/>
+<text x="43.703" y="190.276" font-family="Helvetica, Arial, sans-serif" font-size="1.6" font-weight="normal" fill="#BF3000">MÜHÜR Ø20 – yarısı (metin/ikon/lokal lak yok)</text>
+<text x="175.250" y="215.976" font-family="Helvetica, Arial, sans-serif" font-size="1.6" font-weight="bold" fill="#BF3000">MÜHÜR Ø20 – yarısı</text>
+<text x="175.250" y="217.868" font-family="Helvetica, Arial, sans-serif" font-size="1.3" font-weight="normal" fill="#BF3000">serbest (açılma) kenarına ortalı</text>
+</g>
+<g id="Guvenli_Alan" data-name="Guvenli_Alan" inkscape:groupmode="layer" inkscape:label="Guvenli_Alan" transform="translate(26.000 26.000)">
+<path d="M4.000 83.000 L12.700 83.000 L12.700 197.900 L4.000 197.900 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="1 1"/>
+<path d="M20.700 83.000 L99.600 83.000 L99.600 197.900 L20.700 197.900 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="1 1"/>
+<path d="M107.600 83.000 L116.300 83.000 L116.300 197.900 L107.600 197.900 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="1 1"/>
+<path d="M124.300 48.000 L203.200 48.000 L203.200 197.900 L124.300 197.900 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="1 1"/>
+<path d="M124.800 14.000 L202.700 14.000 L202.700 40.000 L124.800 40.000 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="1 1"/>
+<path d="M20.700 66.300 L99.600 66.300 L99.600 75.000 L20.700 75.000 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="1 1"/>
+<path d="M124.300 205.900 L203.200 205.900 L203.200 214.600 L124.300 214.600 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="1 1"/>
+<path d="M167.623 50.000 L175.750 50.000 A7.000 7.000 0 0 1 175.750 64.000 L167.623 64.000 A8.000 8.000 0 0 1 159.877 64.000 L151.750 64.000 A7.000 7.000 0 0 1 151.750 50.000 L159.877 50.000 A8.000 8.000 0 0 1 167.623 50.000 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="0.6 0.6"/>
+<path d="M167.623 24.000 L175.750 24.000 A7.000 7.000 0 0 1 175.750 38.000 L167.623 38.000 A8.000 8.000 0 0 1 159.877 38.000 L151.750 38.000 A7.000 7.000 0 0 1 151.750 24.000 L159.877 24.000 A8.000 8.000 0 0 1 167.623 24.000 Z" fill="none" stroke="#4DFF00" stroke-width="0.0882" stroke-dasharray="0.6 0.6"/>
+</g>
+<g id="Bilgi" data-name="Bilgi" inkscape:groupmode="layer" inkscape:label="Bilgi" transform="translate(26.000 26.000)">
+<text x="8.302" y="147.562" font-family="Helvetica, Arial, sans-serif" font-size="3.2" font-weight="bold" fill="#262626" transform="rotate(-90 8.302 147.562)">SOL YAN</text>
+<text x="11.470" y="146.038" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#4D4D4D" transform="rotate(-90 11.470 146.038)">16,7 × 122,9</text>
+<text x="54.105" y="141.602" font-family="Helvetica, Arial, sans-serif" font-size="3.2" font-weight="bold" fill="#262626">ÖN YÜZ</text>
+<text x="54.562" y="144.770" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#4D4D4D">86,9 × 122,9</text>
+<text x="49.597" y="148.298" font-family="Helvetica, Arial, sans-serif" font-size="1.8" font-weight="normal" fill="#4D4D4D">dış (baskı) yüzü görünümü</text>
+<text x="111.902" y="135.740" font-family="Helvetica, Arial, sans-serif" font-size="3.2" font-weight="bold" fill="#262626" transform="rotate(-90 111.902 135.740)">SAĞ YAN</text>
+<text x="115.070" y="134.038" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#4D4D4D" transform="rotate(-90 115.070 134.038)">16,7 × 122,9</text>
+<text x="155.484" y="141.602" font-family="Helvetica, Arial, sans-serif" font-size="3.2" font-weight="bold" fill="#262626">ARKA YÜZ</text>
+<text x="158.162" y="144.770" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#4D4D4D">86,9 × 122,9</text>
+<text x="214.580" y="150.366" font-family="Helvetica, Arial, sans-serif" font-size="3.0" font-weight="bold" fill="#262626" transform="rotate(-90 214.580 150.366)">TUTKAL PAYI</text>
+<text x="217.912" y="154.621" font-family="Helvetica, Arial, sans-serif" font-size="1.7" font-weight="normal" fill="#4D4D4D" transform="rotate(-90 217.912 154.621)">15 mm – baskısız / selefonsuz / laksız</text>
+<text x="148.214" y="73.864" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="bold" fill="#262626">BAŞLIK – 1. KAT (arka yüz)</text>
+<text x="151.725" y="76.140" font-family="Helvetica, Arial, sans-serif" font-size="1.5" font-weight="normal" fill="#4D4D4D">iç yüzüne: üst yapıştırma dili + 2. kat</text>
+<text x="178.284" y="37.636" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="bold" fill="#262626" transform="rotate(180 178.284 37.636)">BAŞLIK – 2. KAT (ön yüz)</text>
+<text x="137.024" y="5.540" font-family="Helvetica, Arial, sans-serif" font-size="1.5" font-weight="normal" fill="#4D4D4D">DİKKAT: Bu panelin grafiği açınımda 180° TERS yerleşir (katlanınca düz okunur)</text>
+<text x="151.620" y="8.140" font-family="Helvetica, Arial, sans-serif" font-size="1.5" font-weight="normal" fill="#4D4D4D">bigiden aşağı katlanır, iç yüzü tutkallı</text>
+<path d="M120.800 10.000 L206.700 10.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="182.689" y="4.924" font-family="Helvetica, Arial, sans-serif" font-size="1.6" font-weight="normal" fill="#4D4D4D" transform="rotate(180 182.689 4.924)">İÇE SIKIŞTIRMA PAYI 10 mm (katlanınca görünmez)</text>
+<text x="52.567" y="70.586" font-family="Helvetica, Arial, sans-serif" font-size="2.6" font-weight="bold" fill="#262626">ÜST KAPAK</text>
+<text x="55.873" y="73.262" font-family="Helvetica, Arial, sans-serif" font-size="1.7" font-weight="normal" fill="#4D4D4D">86,9 × 16,7</text>
+<text x="45.816" y="55.584" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="bold" fill="#262626">ÜST YAPIŞTIRMA DİLİ 84,9 × 12</text>
+<text x="42.022" y="58.404" font-family="Helvetica, Arial, sans-serif" font-size="1.4" font-weight="normal" fill="#4D4D4D">dış yüzü baskısız/selefonsuz – başlık katları arasına yapışır</text>
+<text x="9.034" y="72.359" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="bold" fill="#262626" transform="rotate(-90 9.034 72.359)">TOZ KAPAĞI</text>
+<text x="9.034" y="220.259" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="bold" fill="#262626" transform="rotate(-90 9.034 220.259)">TOZ KAPAĞI</text>
+<text x="112.634" y="72.359" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="bold" fill="#262626" transform="rotate(-90 112.634 72.359)">TOZ KAPAĞI</text>
+<text x="112.634" y="220.259" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="bold" fill="#262626" transform="rotate(-90 112.634 220.259)">TOZ KAPAĞI</text>
+<text x="135.368" y="211.264" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="bold" fill="#262626">ALT KAPAK</text>
+<text x="138.023" y="214.312" font-family="Helvetica, Arial, sans-serif" font-size="1.7" font-weight="normal" fill="#4D4D4D">86,9 × 16,7</text>
+<text x="152.198" y="227.592" font-family="Helvetica, Arial, sans-serif" font-size="2.2" font-weight="bold" fill="#262626">GEÇME DİLİ (slit lock)</text>
+<text x="152.913" y="230.340" font-family="Helvetica, Arial, sans-serif" font-size="1.5" font-weight="normal" fill="#4D4D4D">yalnızca zemin rengi – metin yok</text>
+<text x="122.500" y="223.468" font-family="Helvetica, Arial, sans-serif" font-size="1.3" font-weight="normal" fill="#4D4D4D">slit 5</text>
+<text x="202.327" y="223.468" font-family="Helvetica, Arial, sans-serif" font-size="1.3" font-weight="normal" fill="#4D4D4D">slit 5</text>
+<text x="182.250" y="57.176" font-family="Helvetica, Arial, sans-serif" font-size="1.6" font-weight="normal" fill="#4D4D4D">Euro delik</text>
+<text x="182.250" y="59.376" font-family="Helvetica, Arial, sans-serif" font-size="1.6" font-weight="normal" fill="#4D4D4D">32×8 + Ø10</text>
+<text x="182.250" y="32.340" font-family="Helvetica, Arial, sans-serif" font-size="1.5" font-weight="normal" fill="#4D4D4D">2. kat deliği (ayna)</text>
+<path d="M0.000 -8.000 L16.700 -8.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M0.000 -8.000 L1.500 -8.450 L1.500 -7.550 Z" fill="#404040"/>
+<path d="M16.700 -8.000 L15.200 -7.550 L15.200 -8.450 Z" fill="#404040"/>
+<path d="M0.000 52.500 L0.000 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M16.700 48.800 L16.700 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="6.404" y="-8.180" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626">16,7</text>
+<path d="M16.700 -8.000 L103.600 -8.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M16.700 -8.000 L18.200 -8.450 L18.200 -7.550 Z" fill="#404040"/>
+<path d="M103.600 -8.000 L102.100 -7.550 L102.100 -8.450 Z" fill="#404040"/>
+<path d="M16.700 48.800 L16.700 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M103.600 48.800 L103.600 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="58.204" y="-8.180" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626">86,9</text>
+<path d="M103.600 -8.000 L120.300 -8.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M103.600 -8.000 L105.100 -8.450 L105.100 -7.550 Z" fill="#404040"/>
+<path d="M120.300 -8.000 L118.800 -7.550 L118.800 -8.450 Z" fill="#404040"/>
+<path d="M103.600 48.800 L103.600 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M120.300 -1.500 L120.300 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="110.004" y="-8.180" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626">16,7</text>
+<path d="M120.300 -8.000 L207.200 -8.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M120.300 -8.000 L121.800 -8.450 L121.800 -7.550 Z" fill="#404040"/>
+<path d="M207.200 -8.000 L205.700 -7.550 L205.700 -8.450 Z" fill="#404040"/>
+<path d="M120.300 -1.500 L120.300 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M207.200 -1.500 L207.200 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="161.804" y="-8.180" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626">86,9</text>
+<path d="M207.200 -8.000 L222.200 -8.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M207.200 -8.000 L208.700 -8.450 L208.700 -7.550 Z" fill="#404040"/>
+<path d="M222.200 -8.000 L220.700 -7.550 L220.700 -8.450 Z" fill="#404040"/>
+<path d="M207.200 -1.500 L207.200 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M222.200 81.519 L222.200 -9.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="213.588" y="-8.180" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626">15</text>
+<path d="M0.000 -17.000 L222.200 -17.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M0.000 -17.000 L1.500 -17.450 L1.500 -16.550 Z" fill="#404040"/>
+<path d="M222.200 -17.000 L220.700 -16.550 L220.700 -17.450 Z" fill="#404040"/>
+<path d="M0.000 -9.200 L0.000 -18.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M222.200 -9.200 L222.200 -18.200" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="94.895" y="-17.036" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" fill="#262626">222,2 (toplam açınım genişliği)</text>
+<path d="M230.200 0.000 L230.200 44.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M230.200 0.000 L230.650 1.500 L229.750 1.500 Z" fill="#404040"/>
+<path d="M230.200 44.000 L229.750 42.500 L230.650 42.500 Z" fill="#404040"/>
+<text x="233.520" y="23.112" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626" transform="rotate(-90 233.520 23.112)">44</text>
+<path d="M230.200 44.000 L230.200 79.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M230.200 44.000 L230.650 45.500 L229.750 45.500 Z" fill="#404040"/>
+<path d="M230.200 79.000 L229.750 77.500 L230.650 77.500 Z" fill="#404040"/>
+<text x="233.520" y="62.612" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626" transform="rotate(-90 233.520 62.612)">35</text>
+<path d="M230.200 79.000 L230.200 201.900" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M230.200 79.000 L230.650 80.500 L229.750 80.500 Z" fill="#404040"/>
+<path d="M230.200 201.900 L229.750 200.400 L230.650 200.400 Z" fill="#404040"/>
+<text x="233.520" y="142.952" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626" transform="rotate(-90 233.520 142.952)">122,9</text>
+<path d="M230.200 201.900 L230.200 218.600" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M230.200 201.900 L230.650 203.400 L229.750 203.400 Z" fill="#404040"/>
+<path d="M230.200 218.600 L229.750 217.100 L230.650 217.100 Z" fill="#404040"/>
+<text x="233.520" y="212.196" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626" transform="rotate(-90 233.520 212.196)">16,7</text>
+<path d="M230.200 218.600 L230.200 233.600" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M230.200 218.600 L230.650 220.100 L229.750 220.100 Z" fill="#404040"/>
+<path d="M230.200 233.600 L229.750 232.100 L230.650 232.100 Z" fill="#404040"/>
+<text x="233.520" y="227.212" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626" transform="rotate(-90 233.520 227.212)">15</text>
+<path d="M208.700 0.000 L231.400 0.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M208.700 44.000 L231.400 44.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M208.700 79.000 L231.400 79.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M208.700 201.900 L231.400 201.900" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M208.700 218.600 L231.400 218.600" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M208.700 233.600 L231.400 233.600" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M239.200 0.000 L239.200 233.600" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M239.200 0.000 L239.650 1.500 L238.750 1.500 Z" fill="#404040"/>
+<path d="M239.200 233.600 L238.750 232.100 L239.650 232.100 Z" fill="#404040"/>
+<text x="242.664" y="133.871" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" fill="#262626" transform="rotate(-90 242.664 133.871)">233,6 (toplam açınım yüksekliği)</text>
+<path d="M231.400 0.000 L240.400 0.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M206.200 233.600 L240.400 233.600" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M-8.000 54.000 L-8.000 79.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M-8.000 54.000 L-7.550 55.500 L-8.450 55.500 Z" fill="#404040"/>
+<path d="M-8.000 79.000 L-8.450 77.500 L-7.550 77.500 Z" fill="#404040"/>
+<path d="M0.500 54.000 L-9.200 54.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="-8.180" y="67.612" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626" transform="rotate(-90 -8.180 67.612)">25</text>
+<path d="M-8.000 79.000 L-8.000 201.900" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M-8.000 79.000 L-7.550 80.500 L-8.450 80.500 Z" fill="#404040"/>
+<path d="M-8.000 201.900 L-8.450 200.400 L-7.550 200.400 Z" fill="#404040"/>
+<text x="-8.180" y="142.952" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626" transform="rotate(-90 -8.180 142.952)">122,9</text>
+<path d="M-8.000 201.900 L-8.000 226.900" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M-8.000 201.900 L-7.550 203.400 L-8.450 203.400 Z" fill="#404040"/>
+<path d="M-8.000 226.900 L-8.450 225.400 L-7.550 225.400 Z" fill="#404040"/>
+<path d="M0.500 226.900 L-9.200 226.900" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="-8.180" y="215.512" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626" transform="rotate(-90 -8.180 215.512)">25</text>
+<path d="M-1.500 79.000 L-9.200 79.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M-1.500 201.900 L-9.200 201.900" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M94.600 62.300 L94.600 79.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M94.600 62.300 L95.050 63.800 L94.150 63.800 Z" fill="#404040"/>
+<path d="M94.600 79.000 L94.150 77.500 L95.050 77.500 Z" fill="#404040"/>
+<text x="97.812" y="72.304" font-family="Helvetica, Arial, sans-serif" font-size="1.7" font-weight="normal" fill="#262626" transform="rotate(-90 97.812 72.304)">16,7</text>
+<path d="M94.600 50.300 L94.600 62.300" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M94.600 50.300 L95.050 51.800 L94.150 51.800 Z" fill="#404040"/>
+<path d="M94.600 62.300 L94.150 60.800 L95.050 60.800 Z" fill="#404040"/>
+<text x="97.812" y="57.245" font-family="Helvetica, Arial, sans-serif" font-size="1.7" font-weight="normal" fill="#262626" transform="rotate(-90 97.812 57.245)">12</text>
+<path d="M142.750 44.000 L142.750 52.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M142.750 44.000 L143.200 45.500 L142.300 45.500 Z" fill="#404040"/>
+<path d="M142.750 52.000 L142.300 50.500 L143.200 50.500 Z" fill="#404040"/>
+<text x="142.498" y="48.500" font-family="Helvetica, Arial, sans-serif" font-size="1.8" font-weight="normal" fill="#262626" transform="rotate(-90 142.498 48.500)">8</text>
+<path d="M141.250 52.000 L162.750 52.000" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M121.300 240.600 L206.200 240.600" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M121.300 240.600 L122.800 240.150 L122.800 241.050 Z" fill="#404040"/>
+<path d="M206.200 240.600 L204.700 241.050 L204.700 240.150 Z" fill="#404040"/>
+<path d="M121.300 222.100 L121.300 241.800" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M206.200 222.100 L206.200 241.800" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<text x="156.359" y="243.920" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#262626">84,9 (geçme dili)</text>
+<path d="M118.500 193.900 L118.500 201.900" fill="none" stroke="#404040" stroke-width="0.1000"/>
+<path d="M118.500 193.900 L118.950 195.400 L118.050 195.400 Z" fill="#404040"/>
+<path d="M118.500 201.900 L118.050 200.400 L118.950 200.400 Z" fill="#404040"/>
+<text x="121.568" y="198.261" font-family="Helvetica, Arial, sans-serif" font-size="1.3" font-weight="normal" fill="#262626" transform="rotate(-90 121.568 198.261)">8</text>
+</g>
+<g id="Bicak" data-name="Bıçak" inkscape:groupmode="layer" inkscape:label="Bıçak" transform="translate(26.000 26.000)">
+<path d="M0.000 79.000 L1.000 77.000 L1.000 59.000 L3.000 54.000 L13.700 54.000 L15.700 59.000 L15.700 77.000 L16.700 79.000 L16.700 62.300 L17.700 62.300 L17.700 52.300 L19.700 50.300 L100.600 50.300 L102.600 52.300 L102.600 62.300 L103.600 62.300 L103.600 79.000 L104.600 77.000 L104.600 59.000 L106.600 54.000 L117.300 54.000 L119.300 59.000 L119.300 77.000 L120.300 79.000 L120.300 44.000 L120.800 44.000 L120.800 3.000 A3.000 3.000 0 0 1 123.800 0.000 L203.700 0.000 A3.000 3.000 0 0 1 206.700 3.000 L206.700 44.000 L207.200 44.000 L207.200 79.000 L222.200 83.019 L222.200 197.881 L207.200 201.900 L207.200 218.600 L206.200 220.600 L206.200 230.600 A3.000 3.000 0 0 1 203.200 233.600 L124.300 233.600 A3.000 3.000 0 0 1 121.300 230.600 L121.300 220.600 L120.300 218.600 L120.300 201.900 L119.300 203.900 L119.300 221.900 L117.300 226.900 L106.600 226.900 L104.600 221.900 L104.600 203.900 L103.600 201.900 L16.700 201.900 L15.700 203.900 L15.700 221.900 L13.700 226.900 L3.000 226.900 L1.000 221.900 L1.000 203.900 L0.000 201.900 Z" fill="none" stroke="#EC008C" stroke-width="0.0882"/>
+<path d="M166.750 53.000 L175.750 53.000 A4.000 4.000 0 0 1 175.750 61.000 L166.750 61.000 A5.000 5.000 0 0 1 160.750 61.000 L151.750 61.000 A4.000 4.000 0 0 1 151.750 53.000 L160.750 53.000 A5.000 5.000 0 0 1 166.750 53.000 Z" fill="none" stroke="#EC008C" stroke-width="0.0882"/>
+<path d="M166.750 27.000 L175.750 27.000 A4.000 4.000 0 0 1 175.750 35.000 L166.750 35.000 A5.000 5.000 0 0 1 160.750 35.000 L151.750 35.000 A4.000 4.000 0 0 1 151.750 27.000 L160.750 27.000 A5.000 5.000 0 0 1 166.750 27.000 Z" fill="none" stroke="#EC008C" stroke-width="0.0882"/>
+<path d="M120.300 218.600 L125.300 218.600" fill="none" stroke="#EC008C" stroke-width="0.0882"/>
+<path d="M202.200 218.600 L207.200 218.600" fill="none" stroke="#EC008C" stroke-width="0.0882"/>
+<path d="M16.700 79.000 L16.700 201.900" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M103.600 79.000 L103.600 201.900" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M120.300 79.000 L120.300 201.900" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M207.200 79.000 L207.200 201.900" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M0.000 79.000 L16.700 79.000" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M16.700 79.000 L103.600 79.000" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M103.600 79.000 L120.300 79.000" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M17.700 62.300 L102.600 62.300" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M120.800 44.000 L206.700 44.000" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M0.000 201.900 L16.700 201.900" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M103.600 201.900 L120.300 201.900" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M120.300 201.900 L207.200 201.900" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+<path d="M125.300 218.600 L202.200 218.600" fill="none" stroke="#EC008C" stroke-width="0.0882" stroke-dasharray="3 1.5"/>
+</g>
+<g id="Sayfa" data-name="Sayfa" inkscape:groupmode="layer" inkscape:label="Sayfa">
+<text x="26.000" y="276.824" font-family="Helvetica, Arial, sans-serif" font-size="3.4" font-weight="bold" fill="#191919">Candemsoft Akıllı Araç QR Etiketi – Kutu Açınımı (Bıçak İzi) v2</text>
+<text x="26.000" y="281.392" font-family="Helvetica, Arial, sans-serif" font-size="2.2" font-weight="normal" fill="#404040">İç ölçü 86,4 (G) × 16,2 (D) × 122,4 (Y) mm  •  Euro başlık 35 mm  •  350 g/m² GC1, t=0,45 mm  •  Açınım 222,2 × 233,6 mm  •  Ölçek 1:1, mm  •  Dış (baskı) yüzü görünümü</text>
+<path d="M26.000 286.600 L34.000 286.600" fill="none" stroke="#EC008C" stroke-width="0.2646"/>
+<text x="36.000" y="287.320" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#404040">Kesim – spot "Bicak", 0,25 pt, overprint</text>
+<path d="M114.000 286.600 L122.000 286.600" fill="none" stroke="#EC008C" stroke-width="0.2646" stroke-dasharray="3 1.5"/>
+<text x="124.000" y="287.320" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#404040">Bigi – spot "Bicak", kesikli</text>
+<path d="M202.000 286.600 L210.000 286.600" fill="none" stroke="#4DFFFF" stroke-width="0.2646"/>
+<text x="212.000" y="287.320" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#404040">Taşma sınırı (3 mm)</text>
+<path d="M26.000 291.800 L34.000 291.800" fill="none" stroke="#4DFF00" stroke-width="0.2646" stroke-dasharray="1 1"/>
+<text x="36.000" y="292.520" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#404040">Güvenli alan (4 mm) / delik çevresi 3 mm</text>
+<path d="M114.000 290.200 L122.000 290.200 L122.000 293.000 L114.000 293.000 Z" fill="#FFFFB8" stroke="#CCA352" stroke-width="0.1000"/>
+<text x="124.000" y="292.520" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#404040">Tutkal alanı – baskısız/selefonsuz/laksız</text>
+<path d="M202.000 290.200 L210.000 290.200 L210.000 293.000 L202.000 293.000 Z" fill="#D1FFFF" stroke="#1980FF" stroke-width="0.1500"/>
+<text x="212.000" y="292.520" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#404040">Lot kutucuğu – laksız + SELEFONSUZ (inkjet)</text>
+<path d="M26.000 295.400 L34.000 295.400 L34.000 298.200 L26.000 298.200 Z" fill="#FFC79E" stroke="#FF4D00" stroke-width="0.1500"/>
+<text x="36.000" y="297.720" font-family="Helvetica, Arial, sans-serif" font-size="2.0" font-weight="normal" fill="#404040">Mühür alanı Ø20 – metin/ikon/lokal lak yok</text>
+<text x="26.000" y="304.284" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="normal" fill="#404040">Katmanlar: Bıçak, Bilgi, Guvenli_Alan, Muhur_Alani, Lot_Alani, Tutkal_Alani, Tasma. Bıçak dışındaki katmanlar yardımcıdır, baskıya çıkmaz.</text>
+</g>
+</svg>

@@ -135,6 +135,7 @@
   }
 
   const M = T1.olustur({
+    olcek: 0.9,                          // 1 Aralık (Adem): kutu %90 (86,4 × 16,2 × 122,4 iç); etiket 80 × 50 aynı kalır
     rozetCiz,
     sticker: yatayStk,
     stkOran: S.H / S.W, stkROran: S.R / S.W,
@@ -154,7 +155,7 @@
     buyutec: { x: 15.6, y: 50.4, r: 11.2, k: 0.22 },
     lotYok: true,                        // sağ yan kapaktaki beyaz lot/tarih kutusu yok (24 Kasım, Adem)
     arka: {
-      eanYok: true, bant: 29.5, ornekGen: 33, etH: 5.0, etOran: 0.5, etAra: 1.8, ustPay: 3.4, ozSutun: 2, aktTam: true, sutunAra: 4,
+      eanYok: true, bant: 32, ornekGen: 33, etH: 5.0, etOran: 0.5, etAra: 1.8, ustPay: 3.4, ozSutun: 2, aktTam: true, sutunAra: 4,
       // Görsel denge (24 Kasım, Adem): kısa açıklama, tek satırlık özellik adları, küçük rozet + geniş adımlar,
       // aktivasyon kutusu "DENE" çağrısıyla çelişmesin (örnek kamerayla denenir, kendi etiketin uygulamadan).
       aciklama: 'Etiketi camın içine yapıştır. Okutan kişi uygulamasız uyarı gönderir, bildirim sana gelir. ' +
@@ -167,7 +168,7 @@
       rozetH: 8, adimH: 11.5, altHiza: true,
       qrVizor: true,                     // sağ üst QR: sarı vizör + logo (29 Kasım, Adem)
       yasal: (URETICI, ADRES) => [
-        [['Kutu içeriği: ', 700], ['1 QR Etiket (8 × 5 cm), yüzey temizleme mendili, kullanım kılavuzu', 400]],
+        [['Kutu içeriği: ', 700], ['1 QR Etiket (8 × 5 cm), mendil, kullanım kılavuzu', 400]],
         [['Üretici: ', 700], [URETICI, 400]],
         [['Adres: ', 700], [ADRES, 400]],
         [['Destek: ', 700], ['info@kisiselqr.com', 400]],

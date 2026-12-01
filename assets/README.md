@@ -16,6 +16,13 @@ görünümünde gösterir hem de 3D kutuya doku olarak giydirir. Ölçü değiş
 
 Her tasarımın ayrıntılı notları (yerleşim, lak, açık sorular, Candemsoft onayı bekleyen metinler) kendi klasöründeki `README.md` dosyasında.
 
+## Kutu ölçeği (1 Aralık 2026: %90)
+
+Kutu %90'a küçüldü: iç ölçü 86,4 × 16,2 × 122,4 mm (`kutu_acinim.py`, sürüm v2; eski %100 çıktı `*_v1`). Tasarım 2 `olustur({ olcek: 0.9 })`
+ile panelleri yerel %100 ızgarada çizip küçültür; yasal metin `6,5 pt / K` ile gerçek baskıda 6,5 pt kalır. Etiket (sticker) 80 × 50 mm
+kutuyla küçülmez. Tasarım 1 de 0,9 ile çiziliyor ama arka yüz yasal bandı bu ölçüde taşıyor (Tasarım 2 seçildi, düzeltilmedi);
+Tasarım 3 ve 4 yeni ölçüye uyarlanmadı. Yeniden üretim: `python kutu_acinim.py out && python sayfa_olustur.py`, sonra çıkan GEO/SVG/rapor `index.html`'e işlenir.
+
 ## Modül sözleşmesi
 
 ```js

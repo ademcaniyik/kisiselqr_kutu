@@ -15,6 +15,9 @@ const BASE = (document.currentScript && document.currentScript.src || '').replac
 // olustur(CFG): Tasarım 1'in tamamı. CFG boşsa Tasarım 1'in kendisi; Tasarım 2 aynı çizimi başka bir sticker'la
 // (CFG.sticker, oran, gerçek ölçü, küçük çizim ayarları) üretir. Varsayılanlar Tasarım 1'i birebir korur.
 function olustur(CFG) {
+  // CFG.olcek: kutu ölçeği (Tasarım 2: 0,9 = kutu %90). Ön/arka/yan paneller yerel 100 % ızgarada çizilip K ile küçültülür;
+  // yasal metin gerçek punto ≥ 6 pt kalsın diye PTL ile büyütülür. Etiket (sticker) ürünü kutuyla küçülmez: bkz. CFG.stkW/stkH.
+  const K = CFG.olcek || 1;
   CFG = CFG || {};
   const C = {
     K: '#0A0A0A',   // Kişisel Siyah (geniş zemin, zengin siyah)
@@ -353,8 +356,8 @@ function olustur(CFG) {
     };
     const zones = [
       { pts: rectPts(P.Arka.x0, P.Arka.y0, P.Arka.x1, yT), c: C.Y },                 // Euro başlık 1. kat
-      { pts: rectPts(P.On.x0, yBt - FRONT_BAND, P.On.x1, yBt), c: C.Y },            // ön alt sarı bant (ikonlar + mühür)
-      { pts: rectPts(P.Arka.x0, yBt - BACK_BAND, P.Arka.x1, yBt), c: C.Y },          // arka yasal bant
+      { pts: rectPts(P.On.x0, yBt - FRONT_BAND * K, P.On.x1, yBt), c: C.Y },            // ön alt sarı bant (ikonlar + mühür)
+      { pts: rectPts(P.Arka.x0, yBt - BACK_BAND * K, P.Arka.x1, yBt), c: C.Y },          // arka yasal bant
     ];
     // 1) taşma: her baskılı yüzeyin konturu 2 × 3 mm kalınlıkta kendi renginde çizilir;
     //    komşu panelin dolgusu içerideki kısmı örter, yalnızca dışarı taşan 3 mm kalır.
@@ -1184,7 +1187,7 @@ function olustur(CFG) {
     // "su geçirmez & UV dayanımlı" yazıyor ama kanıt gerekli), "acil durum hizmeti değildir", sahte QR uyarısı.
     // 29 Ekim: "Su geçirmez" kaldırıldı (Adem): etiket camın iç yüzüne yapışıyor, suyla temas etmiyor.
     // Sol sütun genişliği EAN'a kadar (≈ 51,7 mm); sığmayan satır 6 pt'ye iner (şartname: yasal ≥ 6 pt).
-    const ls = 6.5 * PT, lc = C.K100;
+    const ls = 6.5 * PT / K, lc = C.K100;   // yerel puntoyu K'ya bölmek = gerçek baskıda 6,5 pt (şartname ≥ 6 pt)
     const eanW = 29.8, eanH = 20.7, ex = w - 8 - eanW, ey = h - 10 - eanH, solW = ARKA.eanYok ? R - L : ex - L - 3;
     let ly = bY + 3.6;
     // 15 Kasım (Adem): kutu içeriğine mendil ve kılavuz eklendi; destek info@; PAP 21 ve Apple atıf satırı kaldırıldı.
@@ -1192,7 +1195,7 @@ function olustur(CFG) {
     // sözcük sınırından alt satıra kayar (devam satırları girintisiz, aynı ağırlıkta).
     const URETICI = 'Arte Bilişim Teknoloji Danışmanlık Tic. Ltd. Şti.';
     const ADRES = 'Reşitpaşa Mah. İstinye Bayırı Cad. Vadi Blk. 2 A2 Kat: 2 No: 11 34460 Maslak / İstanbul';
-    const LH = 2.45;
+    const LH = 2.45 / K;
     const satir = parcalar => {
       let x = L;
       parcalar.forEach(([s2, wt], j) => {
@@ -1327,10 +1330,11 @@ function olustur(CFG) {
     const px = opts.px || 10;
     ctx.save();
     grounds(ctx, g);
-    inPanel(ctx, P.On.x0, yT, gp, yp, 0, (w, h) => front(ctx, w, h, px));
-    inPanel(ctx, P.Arka.x0, yT, gp, yp, 0, (w, h) => back(ctx, w, h, px));
-    inPanel(ctx, P.Sol.x0, yT, dp, yp, 0, (w, h) => sideLeft(ctx, w, h));
-    inPanel(ctx, P.Sag.x0, yT, dp, yp, 0, (w, h) => sideRight(ctx, w, h));
+    const olc = fn => (w, h) => { ctx.save(); ctx.scale(K, K); fn(w / K, h / K); ctx.restore(); };   // paneli yerel 100 % ızgarada çiz, K ile küçült
+    inPanel(ctx, P.On.x0, yT, gp, yp, 0, olc((w, h) => front(ctx, w, h, px)));
+    inPanel(ctx, P.Arka.x0, yT, gp, yp, 0, olc((w, h) => back(ctx, w, h, px)));
+    inPanel(ctx, P.Sol.x0, yT, dp, yp, 0, olc((w, h) => sideLeft(ctx, w, h)));
+    inPanel(ctx, P.Sag.x0, yT, dp, yp, 0, olc((w, h) => sideRight(ctx, w, h)));
     // başlık 1. kat (arka yüz, düz)
     inPanel(ctx, P.Arka.x0, P.Arka.y0, gp, yT - P.Arka.y0, 0,
       (w, h) => header(ctx, w, h, g.hole1.cy - P.Arka.y0 + g.hole1.h / 2));
@@ -1384,6 +1388,6 @@ function olustur(CFG) {
                 adimCizim, EK_IKON, EK_OZELLIK, etiket2, vitrinEkrani: () => SCREEN_T1, sonYasal: () => SON_YASAL };
   return { render, renderIc, drawDieline, ready, sticker, etiket2, colors: C, lib };
 }
-window.KQRTasarim1 = olustur({});
+window.KQRTasarim1 = olustur({ olcek: 0.9 });   // 1 Aralık: kutu %90 (86,4 × 16,2 × 122,4); eski %100 çıktı out/*_v1 dosyalarında
 window.KQRTasarim1.olustur = olustur;
 })();
