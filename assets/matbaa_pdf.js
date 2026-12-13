@@ -220,7 +220,7 @@
         [infoMetni, true],
         [`Grafik: CMYK görsel ${dpi} dpi (marka renkleri birebir: siyah zemin 60/40/40/100, sarı 0/15/100/0, antrasit K85, küçük metin K100; diğerleri yaklaşık dönüşüm). Tutkal alanları baskısız.`, false],
         [`Bıçak: ayrı katman, spot renk "Bicak" (baskıya çıkmaz), 0,25 pt, overprint; düz = kesim, kesikli = bigi. TrimBox = açınım sınırı, BleedBox = +3 mm. 2. sayfa: yalnız bıçak izi.`, false],
-        [`NOT: Numune / dijital baskı dosyasıdır; yazılar görselin içindedir. Ofset seri üretim için vektörel PDF/X-4 (Fogra39, outline font) ayrıca hazırlanacaktır. EAN, SKU, adres ve KVKK alanları onay bekliyor.`, true],
+        [`NOT: Numune / dijital baskı dosyasıdır; yazılar görselin içindedir. Ofset seri üretim için vektörel PDF/X-4 (Fogra39, outline font) ayrıca hazırlanacaktır.`, true],
       ];
       const bilgiOps = (sayfa2) => {
         let s = '0 0 0 1 k\n';

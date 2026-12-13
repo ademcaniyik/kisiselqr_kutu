@@ -25,7 +25,7 @@
   // Yerel ızgara: 80 × 50 mm (sticker'ın gerçek ölçüsü)
   const S = {
     W: 80, H: 50, R: 5.5,
-    CER: { x0: 2.95, y0: 2.85, x1: 46.1, y1: 47.1, kol: 7.6, kal: 1.1, r: 1.6 },   // sarı köşe çerçevesi
+    CER: { x0: 2.95, y0: 2.85, x1: 46.95, y1: 47.05, kol: 7.6, kal: 1.1, r: 1.6 },   // sarı köşe çerçevesi
     KART: { x: 6.0, y: 6.0, s: 37.9, r: 2.4 },                                      // beyaz QR kartı
     QR: { x: 9.3, y: 9.3, s: 31.3 },                                                // 29 modül × 1,08 mm
     SAG: 63.6,                                                                      // sağ sütunun ekseni
@@ -168,7 +168,7 @@
       rozetH: 8, adimH: 11.5, altHiza: true,
       qrVizor: true,                     // sağ üst QR: sarı vizör + logo (29 Kasım, Adem)
       yasal: (URETICI, ADRES) => [
-        [['Kutu içeriği: ', 700], ['1 QR Etiket (8 × 5 cm), mendil, kullanım kılavuzu', 400]],
+        [['Kutu içeriği: ', 700], ['2 QR Etiket (8 × 5 cm), mendil, kullanım kılavuzu', 400]],
         [['Üretici: ', 700], [URETICI, 400]],
         [['Adres: ', 700], [ADRES, 400]],
         [['Destek: ', 700], ['info@kisiselqr.com', 400]],
